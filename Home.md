@@ -5,3 +5,5 @@ Welcome to the Linked-Language wiki!
 * [Software Components](Software-Components)
 
 * [API-Documentation](API-Documentation)
+
+* [Database Diagram](Database-Diagram)
